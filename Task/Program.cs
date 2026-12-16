@@ -1,4 +1,3 @@
-﻿
 class Program
 {
     static void Main(string[] args)
@@ -17,18 +16,17 @@ class Program
             decimal price = decimal.Parse(Console.ReadLine());
 
             Console.WriteLine("Enter the book count: ");
-            int Count = int.Parse(Console.ReadLine());
+            int count = int.Parse(Console.ReadLine());
 
             Console.WriteLine("Enter the book genre: ");
             string genre = Console.ReadLine();
 
             Book b = new Book(name, price, genre);
-            b.Count = Count;
+            b.Count = count;
 
             books[i] = b;
-
-
         }
+
         string choice = "";
 
         while (choice != "0")
@@ -56,14 +54,12 @@ class Program
             }
             else if (choice == "2")
             {
-
                 Console.WriteLine("--- All books ---");
 
                 for (int i = 0; i < books.Length; i++)
                 {
                     Console.WriteLine(books[i].Detail());
                 }
-
             }
             else if (choice == "0")
             {
@@ -74,7 +70,5 @@ class Program
                 Console.WriteLine("Yanlis secim");
             }
         }
-
     }
-
 }
